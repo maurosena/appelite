@@ -1,0 +1,22 @@
+{
+  "name": "ELITE POS Móvil — Domicilios",
+  "short_name": "ELITE POS",
+  "description": "Terminal POS móvil con escáner de cámara trasera para ventas y cartera ELITE",
+  "start_url": "/pos/movil",
+  "display": "standalone",
+  "background_color": "#0b0d13",
+  "theme_color": "#0b0d13",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/logo-elite.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/images/logo-elite.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
